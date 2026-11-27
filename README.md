@@ -10,7 +10,7 @@ Fine-tuned Gemma 4 E2B with LoRA to turn plain-English requests into JSON tool c
 
 ### [telecom-churn-prediction](https://github.com/mohammadhamayel23/telecom-churn-prediction)
 
-Churn model on the IBM Telco dataset with a leakage-safe scikit-learn pipeline. The logistic regression baseline reaches 2.83x lift in the top 10% of customers ranked by risk. LightGBM and an expected-value offer ranking are next. In progress.
+Churn model on the IBM Telco dataset (7,043 customers) with a leakage-safe pipeline. A tuned LightGBM scores PR-AUC 0.665 against 0.634 for logistic regression on 1,409 test customers, a small gain I report with its interval. It also ranks retention offers by expected value, runs a labeled Monte Carlo campaign simulation, and serves results through a FastAPI service and a Streamlit dashboard.
 
 ### DentalFlow (private repo)
 
