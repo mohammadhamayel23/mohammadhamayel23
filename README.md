@@ -6,7 +6,7 @@ Software engineering student in Amman, Jordan, graduating in February 2027. I wo
 
 ### [tool-call-agent](https://github.com/mohammadhamayel23/tool-call-agent)
 
-Fine-tuned Gemma 4 E2B with LoRA to turn plain-English requests into JSON tool calls for a Java backend. It scored 30/30 valid JSON and exact match on a hand-written 30-prompt test set. The README lists the limits: one tool, and the tool name is pre-filled.
+Fine-tuned Gemma 4 E2B with LoRA to turn plain-English requests into JSON tool calls for a Java backend. The model picks one of three tools or declines, and on 60 held-out prompts it gave valid JSON every time and the exact right call 59 times. The README shows the one miss and the limits.
 
 ### [telecom-churn-prediction](https://github.com/mohammadhamayel23/telecom-churn-prediction)
 
