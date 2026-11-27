@@ -1,6 +1,6 @@
 # Mohammad Hamayel
 
-Software engineering student in Amman, Jordan, graduating in February 2027. I work on applied machine learning and build apps in Flutter.
+Software engineering student in Amman, Jordan, graduating in February 2027. I work on data science and applied machine learning, and I build apps in Flutter.
 
 ## Projects
 
@@ -18,7 +18,7 @@ Bilingual English/Arabic dental clinic app in Flutter, with appointments, patien
 
 ## Tools
 
-Python, scikit-learn, PyTorch, pandas, Java, Dart and Flutter, JavaScript, Git.
+Python, pandas, NumPy, SQL, scikit-learn, LightGBM, SHAP, PyTorch, FastAPI, Streamlit, Java, Dart and Flutter, JavaScript, Git.
 
 ## Contact
 
