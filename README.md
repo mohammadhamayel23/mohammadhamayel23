@@ -1,6 +1,6 @@
 # Mohammad Hamayel
 
-I work on software engineering, machine learning and data science. I build full-stack web apps in React and TypeScript, with Python and PostgreSQL backends. I'm based in Amman, Jordan, and finishing my BSc in February 2027.
+I'm a software engineer focused on system architecture and backend engineering: designing data models, APIs and the rules that keep systems consistent, in Python, TypeScript and PostgreSQL. I also work on applied machine learning and LLM fine-tuning. I'm based in Amman, Jordan, and finishing my BSc in February 2027.
 
 ## Projects
 
