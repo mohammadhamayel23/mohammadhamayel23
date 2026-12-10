@@ -1,6 +1,6 @@
 # Mohammad Hamayel
 
-I work on software engineering, machine learning and data science. I build full-stack web apps in React and TypeScript, and mobile apps in Flutter. I'm based in Amman, Jordan, and finishing my BSc in February 2027.
+I work on software engineering, machine learning and data science. I build full-stack web apps in React and TypeScript, with Python and PostgreSQL backends. I'm based in Amman, Jordan, and finishing my BSc in February 2027.
 
 ## Projects
 
@@ -18,11 +18,11 @@ Churn model on the IBM Telco dataset (7,043 customers) with a leakage-safe pipel
 
 ### DentalFlow (private repo)
 
-Bilingual English/Arabic patient records and billing platform for dental clinics, built in Flutter on Supabase (PostgreSQL). Appointments, patient charts, treatment plans, insurance billing, role-based access and booking rules enforced in the database, and an interactive 3D tooth chart in three.js.
+Bilingual English/Arabic patient records and billing platform for dental clinics on Supabase (PostgreSQL). I designed the data model, with role-based access, double-booking rules and fee checks enforced in the database, insurance billing with partial approvals and yearly limits, and an interactive 3D tooth chart in three.js.
 
 ## Tools
 
-Python, pandas, NumPy, SQL, scikit-learn, LightGBM, SHAP, PyTorch, FastAPI, Streamlit, Docker, GitHub Actions, MLflow, TypeScript, React, JavaScript, Vite, Vitest, Supabase (PostgreSQL), three.js, Java, Dart and Flutter, Git.
+Python, pandas, NumPy, SQL, scikit-learn, LightGBM, SHAP, PyTorch, FastAPI, Streamlit, Docker, GitHub Actions, MLflow, TypeScript, React, JavaScript, Vite, Vitest, Supabase (PostgreSQL), three.js, Java, Git.
 
 ## Contact
 
